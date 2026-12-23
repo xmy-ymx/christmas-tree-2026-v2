@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1723"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="application-version" content="0.11.0"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>一棵圣诞树，送给你</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0a1622;color:#f0e6d3}
+body{font-family:'Songti SC','STSong','Noto Serif CJK SC','PingFang SC',serif}button{font:inherit;cursor:pointer}
+#night{position:absolute;inset:0;touch-action:none;outline:0}#night canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.letter{position:absolute;left:clamp(24px,4.9vw,90px);top:clamp(30px,8vh,100px);max-width:min(27vw,365px);pointer-events:none;text-shadow:0 1px 13px #071320dc}
+.letter{transition:opacity .75s ease}.lighting-tree .letter{opacity:0}.lighting-tree #wish{pointer-events:none}
+@media(prefers-reduced-motion:reduce){.letter{transition:none}}
+#to{font-size:clamp(16px,1.46vw,25px);font-weight:500;letter-spacing:.09em;color:#e8d7b7;margin:0 0 16px}
+#wish{margin:0;color:#f2e8d6;font-size:clamp(17px,1.54vw,28px);line-height:1.72;letter-spacing:.035em;white-space:pre-wrap;overflow-wrap:anywhere;max-height:48vh;overflow:auto;pointer-events:auto;scrollbar-width:thin;scrollbar-color:#7c7e72 transparent}
+#from{margin:16px 0 0;font-size:13px;letter-spacing:.1em;color:#c3c3b5}
+#reader-controls{position:absolute;right:clamp(22px,4vw,70px);bottom:max(4vh,env(safe-area-inset-bottom));text-align:right;font:400 12px/1.6 'PingFang SC','Microsoft YaHei',sans-serif}
+#reader-controls button{background:rgba(10,23,32,.64);color:#e5d8bd;border:1px solid #99896b83;border-radius:20px;padding:7px 13px;margin-left:5px}
+#reader-controls button:hover,#reader-controls button:focus-visible{color:#fff2d5;border-color:#dfcba4}
+#direction{margin:9px 2px 0;color:#b8c3c3;letter-spacing:.045em}
+[hidden]{display:none!important}@media(max-width:690px){.letter{left:24px;top:max(22px,env(safe-area-inset-top));max-width:84vw}#to{font-size:14px;margin-bottom:6px}#wish{font-size:17px;line-height:1.5;max-height:16vh}#from{font-size:11px;margin-top:5px}#reader-controls{right:16px;bottom:max(13px,env(safe-area-inset-bottom))}#reader-controls button{padding:6px 11px;font-size:11px}#direction{font-size:10px}}
+#shared-photo{padding:0;background:transparent;border:0;outline:none;max-width:90vw;max-height:86vh}
+#shared-photo::backdrop{background:rgba(5,14,25,.82)}
+#shared-photo img{display:block;max-width:90vw;max-height:76vh;margin:auto;object-fit:contain}
+#shared-photo button{display:block;margin:12px auto 0;background:transparent;color:#f0e6d3;border:0;padding:6px 16px}
+/* EMBED_GALAXY_STYLE */
+</style></head><body><main id="night" aria-label="朋友送来的互动光树"><canvas id="land"></canvas><canvas id="photons"></canvas><canvas id="air"></canvas></main>
+<section class="letter" aria-label="朋友的祝福"><h1 id="to"></h1><p id="wish"></p><p id="from"></p></section>
+<dialog id="shared-photo" aria-label="随信照片"><img id="shared-picture" alt="朋友随信寄来的照片"><button type="button" id="close-photo">收起照片</button></dialog>
+<div id="reader-controls" hidden><button type="button" id="view-photo" hidden>看照片</button><button type="button" id="replay">重看点亮</button><button type="button" id="audio" aria-pressed="false">开启音乐</button><button type="button" id="spread" aria-pressed="false">展开星河</button><p id="direction"></p></div><noscript>请用浏览器打开，并启用 JavaScript 来欣赏这棵光树。</noscript>
+<script type="application/json" id="tree-data">null</script>
+<script type="application/json" id="tree-example"><!-- EMBED_EXAMPLE --></script>
+<!-- EMBED_RENDERER -->
+</body></html>
